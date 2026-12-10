@@ -111,7 +111,7 @@ I approach software engineering with a strong emphasis on security, performance,
 ## Connect With Me
 
 - 📧 Email: [irfan_439@live.co.uk](mailto:irfan_439@live.co.uk)
-- 💼 LinkedIn: [Connect with me on LinkedIn](www.linkedin.com/in/irfan-kachwala-8372572a7)
+- 💼 LinkedIn: [Connect with me on LinkedIn](https://www.linkedin.com/in/irfan-kachwala-8372572a7)
 
 ---
 
